@@ -1,0 +1,121 @@
+/* About Page Styles */
+
+.about-page {
+  min-height: 100vh;
+  position: relative;
+  padding: var(--space-lg);
+  padding-top: 80px; /* Space for navigation */
+}
+
+/* About page background */
+.about-page .landing-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    #1a1a2e 0%,
+    #2d2d44 50%,
+    #1a1a2e 100%
+  );
+  z-index: -2;
+}
+
+.about-page .landing-background::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: 
+    radial-gradient(circle at 20% 80%, rgba(255, 105, 180, 0.3) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(0, 212, 255, 0.3) 0%, transparent 50%),
+    radial-gradient(circle at 40% 40%, rgba(157, 78, 221, 0.2) 0%, transparent 50%);
+}
+
+.about-header {
+  position: relative;
+  z-index: 10;
+  margin-bottom: var(--space-lg);
+}
+
+.about-main {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.about-container {
+  max-width: 700px;
+  width: 100%;
+  padding: var(--space-xl);
+}
+
+.about-title {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  text-align: center;
+  margin: 0 0 var(--space-xl);
+  color: var(--white);
+}
+
+.about-section {
+  margin-bottom: var(--space-xl);
+}
+
+.about-section h2 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--pink-hot);
+  margin: 0 0 var(--space-md);
+}
+
+.about-section p {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--pink-light);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--pink-light);
+}
+
+.feature-list li {
+  padding: var(--space-sm) 0;
+  border-bottom: 1px solid rgba(255, 105, 180, 0.1);
+}
+
+.feature-list li:last-child {
+  border-bottom: none;
+}
+
+.about-cta {
+  text-align: center;
+  margin-top: var(--space-xl);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .about-page {
+    padding: var(--space-md);
+  }
+  
+  .about-container {
+    padding: var(--space-lg);
+  }
+  
+  .about-title {
+    font-size: 2rem;
+  }
+}

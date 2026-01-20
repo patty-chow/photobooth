@@ -1,0 +1,240 @@
+/* Upload Component Styles */
+
+.upload-container {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.file-input-hidden {
+  display: none;
+}
+
+/* Upload Area */
+.upload-area {
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(157, 78, 221, 0.3);
+}
+
+.upload-header {
+  text-align: center;
+  margin-bottom: var(--space-lg);
+}
+
+.upload-title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--white);
+  margin: 0 0 var(--space-sm);
+  background: var(--gradient-y2k);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.upload-hint {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  color: var(--pink-light);
+  margin: 0;
+  opacity: 0.8;
+}
+
+/* Photo Grid */
+.upload-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+}
+
+.upload-slot {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border: 2px dashed rgba(255, 105, 180, 0.4);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s var(--transition-smooth);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.upload-slot:hover {
+  border-color: var(--pink-hot);
+  background: rgba(255, 105, 180, 0.1);
+  transform: scale(1.02);
+}
+
+.upload-slot.active {
+  border-color: var(--pink-hot);
+  box-shadow: 0 0 20px rgba(255, 105, 180, 0.3);
+}
+
+.upload-slot.filled {
+  border-style: solid;
+  border-color: var(--purple-electric);
+}
+
+.upload-slot.filled:hover {
+  border-color: var(--pink-hot);
+}
+
+.upload-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Empty slot content */
+.empty-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: var(--space-xs);
+}
+
+.plus-icon {
+  font-size: 2.5rem;
+  color: var(--pink-hot);
+  opacity: 0.6;
+  transition: all 0.3s;
+}
+
+.upload-slot:hover .plus-icon {
+  opacity: 1;
+  transform: scale(1.2);
+}
+
+.slot-label {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  color: var(--pink-light);
+  opacity: 0.7;
+}
+
+/* Remove button */
+.remove-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 28px;
+  height: 28px;
+  background: rgba(0, 0, 0, 0.7);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  color: white;
+  font-size: 0.875rem;
+  cursor: pointer;
+  opacity: 0;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.upload-slot:hover .remove-btn {
+  opacity: 1;
+}
+
+.remove-btn:hover {
+  background: var(--pink-hot);
+  border-color: var(--pink-hot);
+  transform: scale(1.1);
+}
+
+/* Slot number badge */
+.slot-number-badge {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  width: 24px;
+  height: 24px;
+  background: var(--purple-electric);
+  border-radius: 50%;
+  color: white;
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Status */
+.upload-status {
+  text-align: center;
+  margin-bottom: var(--space-md);
+}
+
+.photo-count {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--pink-light);
+}
+
+/* Action buttons */
+.upload-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  justify-content: center;
+}
+
+.btn-add-more {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  padding: var(--space-sm) var(--space-lg);
+  background: rgba(157, 78, 221, 0.3);
+  border: 2px solid var(--purple-electric);
+  border-radius: var(--radius-full);
+  color: var(--purple-light);
+  cursor: pointer;
+  transition: all 0.3s var(--transition-smooth);
+}
+
+.btn-add-more:hover {
+  background: var(--purple-electric);
+  color: var(--white);
+}
+
+.btn-reset {
+  font-size: 0.875rem;
+  padding: var(--space-sm) var(--space-md);
+}
+
+.btn-continue {
+  padding: var(--space-md) var(--space-xl);
+  font-size: 1.125rem;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .upload-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-sm);
+  }
+  
+  .upload-area {
+    padding: var(--space-md);
+  }
+  
+  .upload-title {
+    font-size: 1.25rem;
+  }
+  
+  .plus-icon {
+    font-size: 2rem;
+  }
+  
+  .upload-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .upload-actions button {
+    width: 100%;
+  }
+}

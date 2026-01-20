@@ -1,0 +1,190 @@
+/* Y2K Theme Styles */
+
+/* Glitter/Sparkle Animation */
+@keyframes sparkle {
+  0%, 100% { opacity: 0; transform: scale(0); }
+  50% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(5deg); }
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes bounce-in {
+  0% { transform: scale(0); opacity: 0; }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes shimmer {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(255, 105, 180, 0.4); }
+  50% { box-shadow: 0 0 40px rgba(255, 105, 180, 0.8), 0 0 60px rgba(157, 78, 221, 0.4); }
+}
+
+/* Y2K Button Styles */
+.btn-y2k {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  padding: 1rem 2.5rem;
+  border: none;
+  border-radius: var(--radius-full);
+  background: var(--gradient-y2k);
+  background-size: 200% 200%;
+  color: var(--white);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s var(--transition-bounce);
+  box-shadow: var(--shadow-retro), var(--shadow-glow-pink);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.btn-y2k:hover {
+  transform: translateY(-4px) scale(1.05);
+  animation: pulse-glow 1s ease-in-out infinite;
+  background-position: 100% 50%;
+}
+
+.btn-y2k:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.btn-y2k::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: var(--gradient-shine);
+  transition: left 0.5s;
+  border-radius: inherit;
+}
+
+.btn-y2k:hover::before {
+  animation: shimmer 1s ease-in-out;
+}
+
+/* Star Decoration */
+.star {
+  display: inline-block;
+  color: var(--yellow-sunny);
+  text-shadow: 0 0 10px var(--yellow-sunny);
+  animation: sparkle 2s ease-in-out infinite;
+}
+
+.star:nth-child(2) { animation-delay: 0.3s; }
+.star:nth-child(3) { animation-delay: 0.6s; }
+.star:nth-child(4) { animation-delay: 0.9s; }
+
+/* Butterfly Decoration */
+.butterfly {
+  position: absolute;
+  font-size: 2rem;
+  animation: float 4s ease-in-out infinite;
+  filter: drop-shadow(0 0 8px rgba(255, 105, 180, 0.6));
+}
+
+.butterfly:nth-child(odd) {
+  animation-duration: 5s;
+  animation-delay: 1s;
+}
+
+/* Heart Decoration */
+.heart {
+  color: var(--pink-hot);
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Holographic Effect */
+.holographic {
+  background: linear-gradient(
+    135deg,
+    #ff69b4 0%,
+    #00d4ff 25%,
+    #adff2f 50%,
+    #ff69b4 75%,
+    #9d4edd 100%
+  );
+  background-size: 400% 400%;
+  animation: gradient-shift 3s ease infinite;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Frosted Glass Effect */
+.glass {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: var(--radius-lg);
+}
+
+/* Y2K Card Style */
+.card-y2k {
+  background: linear-gradient(135deg, rgba(255, 182, 213, 0.3), rgba(199, 125, 255, 0.3));
+  border: 3px solid var(--pink-hot);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-retro-pink);
+}
+
+/* Text Styles */
+.text-gradient {
+  background: var(--gradient-y2k);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-glow {
+  text-shadow: 
+    0 0 10px var(--pink-hot),
+    0 0 20px var(--purple-electric),
+    0 0 30px var(--blue-electric);
+}
+
+.text-retro {
+  text-shadow: 
+    3px 3px 0 var(--purple-electric),
+    6px 6px 0 var(--blue-electric);
+}
+
+/* Decorative Elements */
+.decoration-star {
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.decoration-star::before {
+  content: '✦';
+  font-size: 1.5rem;
+  color: var(--yellow-sunny);
+  text-shadow: 0 0 10px var(--yellow-sunny);
+  animation: sparkle 3s ease-in-out infinite;
+}

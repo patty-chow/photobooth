@@ -1,0 +1,57 @@
+/* Y2K / 90s Design System - Lizzie McGuire Vibes */
+
+:root {
+  /* Primary Colors - Hot & Electric */
+  --pink-hot: #FF69B4;
+  --pink-bubblegum: #FF85C1;
+  --pink-light: #FFB6D5;
+  --purple-electric: #9D4EDD;
+  --purple-light: #C77DFF;
+  --blue-electric: #00D4FF;
+  --blue-sky: #7DF9FF;
+  --green-lime: #ADFF2F;
+  --yellow-sunny: #FFFF00;
+  --orange-tangerine: #FF9500;
+  
+  /* Neutral & Accent */
+  --silver: #C0C0C0;
+  --holographic: linear-gradient(135deg, #FF69B4, #00D4FF, #ADFF2F, #FF69B4);
+  --white: #FFFFFF;
+  --black: #1A1A2E;
+  --gray-dark: #2D2D44;
+  
+  /* Gradients */
+  --gradient-y2k: linear-gradient(135deg, #FF69B4 0%, #9D4EDD 50%, #00D4FF 100%);
+  --gradient-sunset: linear-gradient(180deg, #FF9500 0%, #FF69B4 50%, #9D4EDD 100%);
+  --gradient-cotton-candy: linear-gradient(135deg, #FFB6D5 0%, #C77DFF 50%, #7DF9FF 100%);
+  --gradient-shine: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+  
+  /* Fonts */
+  --font-display: 'Bungee', cursive;
+  --font-body: 'Fredoka', sans-serif;
+  --font-cursive: 'Pacifico', cursive;
+  
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 2rem;
+  --space-xl: 4rem;
+  
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+  
+  /* Shadows */
+  --shadow-glow-pink: 0 0 20px rgba(255, 105, 180, 0.6);
+  --shadow-glow-blue: 0 0 20px rgba(0, 212, 255, 0.6);
+  --shadow-glow-purple: 0 0 20px rgba(157, 78, 221, 0.6);
+  --shadow-retro: 4px 4px 0px var(--black);
+  --shadow-retro-pink: 4px 4px 0px var(--pink-hot);
+  
+  /* Transitions */
+  --transition-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  --transition-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+}
